@@ -1,0 +1,55 @@
+body{
+    background-color: #f5deb6;
+}
+.brand h1 {
+  margin-left: -5px;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+.brand{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+h1{
+    font-family: 'Chilanka';
+    color: #926b28;
+    text-align: center;
+}
+img{
+    width: 100px;
+    margin : 10px;
+
+}
+header {
+    text-align: center;
+    justify-content: space-between;
+    background-color: #FCF6D9;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px #856837;
+
+}
+nav a {
+    font-family: 'Chilanka';
+    text-decoration: none;
+    margin :20px;
+    padding: 10px 10px 10px 10px;
+    color: #c29a56;
+    font-size: 20pt;
+    font-weight: 500px 
+}
+nav a:hover{
+    color: #7a5b24;
+    transition: 0.5s;
+    margin: 10px;
+    box-shadow: 4px;
+    font-size: 25pt;
+}
+i {
+    margin: 10px;
+}
+nav{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
